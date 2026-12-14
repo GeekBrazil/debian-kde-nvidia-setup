@@ -156,6 +156,18 @@ node -v && npm -v        # confirma Node.js LTS
 tailscale status         # confirma conexão na rede privada
 ```
 
+## Por que manter este projeto no GitHub?
+
+Manter um guia de pós-instalação e scripts de setup versionados no GitHub traz benefícios práticos diretos para quem formata máquinas ou trabalha com infraestrutura:
+
+1. **Reprodutibilidade em qualquer máquina:** após instalar o sistema operacional, basta clonar o repositório (ou rodar `curl` direto da URL *raw*) em vez de procurar comandos soltos em anotações antigas.
+2. **Histórico de versões e rollback:** quando uma nova versão do Debian, do kernel ou do driver NVIDIA muda o nome de um pacote (como `docker-compose` no Debian 13), o histórico do Git registra exatamente o que funcionou em cada versão.
+3. **Evolução incremental e modular:** você pode começar com um `README.md` simples e ir adicionando scripts por perfil (`dev`, `3d/video`, `lvm-snapshots`) sem quebrar o guia principal.
+4. **Documentação viva para comunidade, alunos e portfólio:** serve ao mesmo tempo como referência pública para outros usuários de Debian + KDE + NVIDIA, material de apoio para cursos/artigos e vitrine técnica organizada.
+5. **Independência de máquina local:** mesmo que o SSD falhe ou você troque de notebook, seus procedimentos validados continuam acessíveis na nuvem com `git clone`.
+
+---
+
 ## Licença
 
 MIT — consulte [LICENSE](LICENSE).
